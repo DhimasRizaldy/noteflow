@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "noteflow",
+    "name": "NoteFlow",
     "slug": "noteflow",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -8,15 +8,18 @@
     "scheme": "noteflow",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "description": "Aplikasi modern untuk mengorganisir dan mengelola aktivitas harian Anda dengan efisien",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.noteflow.activityorganizer"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/images/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#4c669f"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.noteflow.activityorganizer"
     },
     "web": {
       "bundler": "metro",
@@ -31,9 +34,10 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff"
+          "backgroundColor": "#4c669f"
         }
-      ]
+      ],
+      "expo-audio"
     ],
     "experiments": {
       "typedRoutes": true
